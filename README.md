@@ -15,7 +15,7 @@ A single Tampermonkey/userscript mod combining three systems for the GeoFS Airbu
   - `https://geo-fs.com/geofs.php*`
   - `https://www.geo-fs.com/geofs.php*`
   - `https://beta.geo-fs.com/geofs.php*`
-- **Install:** Create a new userscript in your manager, paste the full contents of `GeoFS Airbus A350 OIS - EFB + MFD + Realism (v9.5)-9.5.0.txt`, save, and load GeoFS with the Airbus A350.
+- **Install:** Create a new userscript in your manager, paste the full contents of `mainUserScript.js`, save, and load GeoFS with the Airbus A350.
 - **External dependency (`@require`):**
   - `https://www.gstatic.com/draco/versioned/decoders/1.5.7/draco_decoder.js` (used for Draco-compressed glTF cockpit geometry extraction).
 - **Execution timing:** `@run-at document-idle`, `@noframes`.
@@ -99,4 +99,4 @@ Look for `[A350 OIS v9.5]` messages in browser DevTools:
 - `readFlight()` (OIS display) still maps `ac.animationValue?.ktas` to `gsKt` (unlike `readMfdTelemetry()`, which prioritizes `groundSpeedKnt`).
 - `fetchNominatimAirportName()` cannot set a custom `User-Agent` via standard browser `fetch()`, so v9.5.0 relies on a 10 s throttle and `Accept-Language: en` (note the code comment pointing out `GM_xmlhttpRequest` is the only path permitted to send `User-Agent`).
 - `resolveMfdGear()` reports `DOWN` (`< 0.1`), `UP` (`> 0.9`), and `TRANS` (between).
-- The following areas from the earlier code review did **not** appear in the `v9.4.0 → v9.5.0` diff, so confirm their current state in source if you intend to address them: `ensureOurAirportsLoaded()` retry backoff (line 3052), `TerrainAwareness` duplicate `g:terrain` key (line 1442), `Telemetry` EMA reset on teleport (line 427), `gearMoved` gating when `gearRefAssumed` is `true` (line 555+), and `Callouts` priority order for simultaneous takeoff callouts (line 1225).
+- The following areas from the earlier code review did **not** appear in the `1.0` diff, so confirm their current state in source if you intend to address them: `ensureOurAirportsLoaded()` retry backoff (line 3052), `TerrainAwareness` duplicate `g:terrain` key (line 1442), `Telemetry` EMA reset on teleport (line 427), `gearMoved` gating when `gearRefAssumed` is `true` (line 555+), and `Callouts` priority order for simultaneous takeoff callouts (line 1225).
