@@ -73,10 +73,7 @@ Deleting everything between those markers cleanly removes all audio, GPWS, callo
 
 | File | Version | Lines | Size | Notes |
 | --- | --- | ---: | ---: | --- |
-| `GeoFS Airbus A350 OIS - EFB + MFD (v8)-9.3.0 (1).txt` | `9.3.0` | 7,967 | 340,621 chars | Earlier combined build; lacked `@noframes` and bare `geo-fs.com` match |
 | `GeoFS Civil Aviation Realism Suite-2.2.0.txt` | `2.2.0` | 3,112 | 144,804 chars | Standalone realism suite (MIT, `@author ismailovisroilzhon-aloliz`, `@grant none`, `window.GeoFSCivSuite`, `Alt+Shift+H`) |
-| `GeoFS_A350_OIS_MFD_Realism_v9.4.0.user.js` | `9.4.0` | 8,159 | 352,390 chars | Integrated realism moved to top block; added `@noframes` and `https://geo-fs.com/geofs.php*` |
-| `GeoFS Airbus A350 OIS - EFB + MFD + Realism (v9.5)-9.5.0.txt` | `9.5.0` | 8,359 | 363,391 chars | Current release (telemetry, V-speed sync, gear learning, async CSV indexing, pop-out & lifecycle fixes) |
 
 ---
 
