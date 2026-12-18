@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         GeoFS Airbus A350 OIS / EFB + MFD + Realism (v9.5)
 // @namespace    https://github.com/geofs-a350-ois
-// @version      9.5.0
+// @version      1.0
 // @description  Airbus A350 OIS/EFB (Display 1, Jeppesen/Lido OANS) plus zero-lag dual-pane standalone Cesium.Primitive Airbus A350 MFD (FMS 1 / FMS 2 / SURV / FCU BKUP / CHECKLIST / MONITOR), unified 3D Möller-Trumbore raycast picking, exact paired mouse-press handling, 2D pop-out mirror (Alt+M), instant global OurAirports runway/airport lookup, plus the integrated Civil Aviation Realism engine (GPWS, callouts, TCAS, debrief) controlled from the MFD REALISM page.
-// @author       GeoFS Cockpit Mod
+// @author       Isroil Ismailov https://github.com/ismailovisroilzhon-aloliz
 // @match        https://geo-fs.com/geofs.php*
 // @match        https://www.geo-fs.com/geofs.php*
 // @match        https://beta.geo-fs.com/geofs.php*
