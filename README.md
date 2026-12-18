@@ -3,7 +3,7 @@
 A single Tampermonkey/userscript mod combining three systems for the GeoFS Airbus A350 cockpit:
 
 1. **OIS / EFB (Display 1)** — Texture-composited cockpit EFB with Jeppesen/Lido-style OANS airport display and exact 3D Möller–Trumbore ray-triangle click picking.
-2. **Standalone MFD (Display 2)** — Zero-lag dual-pane `Cesium.Primitive` multifunction display (`1024×640`) with pages for `FMS 1`, `FMS 2`, `SURV`, `FCU BKUP`, `CHECKLIST`, `MONITOR`, and `REALISM`, plus raycast picking, an on-screen scratchpad, and a 2D pop-out mirror (`Alt+L`).
+2. **Standalone MFD (Display 2)** — Zero-lag dual-pane `Cesium.Primitive` multifunction display (`1024×640`) with pages for `FMS 1`, `FMS 2`, `SURV`, `FCU BKUP`, `CHECKLIST`, `MONITOR`, and `REALISM`, plus raycast picking, an on-screen scratchpad, and a 2D pop-out mirror (`Alt+M`).
 3. **Integrated Civil Aviation Realism Engine** — Embedded GPWS, predictive terrain awareness, takeoff/approach/config monitors, V1/VR and flight callouts, TCAS traffic/RA logic, cabin PA, dispatch/flight-plan tracking, scoring, and landing debrief, controlled directly from the MFD `REALISM` page.
 
 ---
