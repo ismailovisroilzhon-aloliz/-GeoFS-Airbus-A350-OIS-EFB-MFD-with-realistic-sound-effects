@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GeoFS Airbus A350 OIS / EFB + MFD + Realism
 // @namespace    https://github.com/ismailovisroilzhon-aloliz/-GeoFS-Airbus-A350-OIS-EFB-MFD-with-realistic-sound-effects
-// @version      9.5
+// @version      1.0
 // @description  Airbus A350 OIS/EFB (Display 1, Jeppesen/Lido OANS) plus zero-lag dual-pane standalone Cesium.Primitive Airbus A350 MFD (FMS 1 / FMS 2 / SURV / FCU BKUP / CHECKLIST / MONITOR), unified 3D Möller-Trumbore [keep the rest of your existing description line]
 // @author       Isroil Ismailov 
 // @license      PolyForm-Noncommercial-1.0.0
