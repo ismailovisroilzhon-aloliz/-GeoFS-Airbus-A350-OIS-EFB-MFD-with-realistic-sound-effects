@@ -1,9 +1,12 @@
 // ==UserScript==
-// @name         GeoFS Airbus A350 OIS / EFB + MFD + Realism (v9.5)
-// @namespace    https://github.com/geofs-a350-ois
-// @version      1.0
-// @description  Airbus A350 OIS/EFB (Display 1, Jeppesen/Lido OANS) plus zero-lag dual-pane standalone Cesium.Primitive Airbus A350 MFD (FMS 1 / FMS 2 / SURV / FCU BKUP / CHECKLIST / MONITOR), unified 3D Möller-Trumbore raycast picking, exact paired mouse-press handling, 2D pop-out mirror (Alt+M), instant global OurAirports runway/airport lookup, plus the integrated Civil Aviation Realism engine (GPWS, callouts, TCAS, debrief) controlled from the MFD REALISM page.
-// @author       Isroil Ismailov https://github.com/ismailovisroilzhon-aloliz
+// @name         GeoFS Airbus A350 OIS / EFB + MFD + Realism
+// @namespace    https://github.com/ismailovisroilzhon-aloliz/-GeoFS-Airbus-A350-OIS-EFB-MFD-with-realistic-sound-effects
+// @version      9.5
+// @description  Airbus A350 OIS/EFB (Display 1, Jeppesen/Lido OANS) plus zero-lag dual-pane standalone Cesium.Primitive Airbus A350 MFD (FMS 1 / FMS 2 / SURV / FCU BKUP / CHECKLIST / MONITOR), unified 3D Möller-Trumbore [keep the rest of your existing description line]
+// @author       Isroil Ismailov 
+// @license      PolyForm-Noncommercial-1.0.0
+// @homepageURL  https://github.com/ismailovisroilzhon-aloliz/-GeoFS-Airbus-A350-OIS-EFB-MFD-with-realistic-sound-effects
+// @supportURL   https://github.com/ismailovisroilzhon-aloliz/-GeoFS-Airbus-A350-OIS-EFB-MFD-with-realistic-sound-effects/discussions
 // @match        https://geo-fs.com/geofs.php*
 // @match        https://www.geo-fs.com/geofs.php*
 // @match        https://beta.geo-fs.com/geofs.php*
@@ -17,10 +20,21 @@
 // @connect      maps.mail.ru
 // @connect      overpass.private.coffee
 // @connect      nominatim.openstreetmap.org
-// @connect      *
 // @noframes
 // @run-at       document-idle
 // ==/UserScript==
+
+/*
+ * SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+ * License URL: https://polyformproject.org/licenses/noncommercial/1.0.0
+ *
+ * Required Notice: Copyright (c) 2026 Isroil Ismailov
+ * Original Repo: https://github.com/ismailovisroilzhon-aloliz/[your-repo]
+ *
+ * Free for all GeoFS pilots to use, tweak, and improve (noncommercial only — no selling).
+ * Modified it or made something cool? I'd love to see your diff and test it myself!
+ * Fork it on GitHub or drop a link in Issues / Discussions.
+ */
 
 // ==========================================
 // REALISM ADD-ON START from 20-2509
