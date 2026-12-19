@@ -29,7 +29,7 @@
  * License URL: https://polyformproject.org/licenses/noncommercial/1.0.0
  *
  * Required Notice: Copyright (c) 2026 Isroil Ismailov
- * Original Repo: https://github.com/ismailovisroilzhon-aloliz/[your-repo]
+ * Original Repo: https://github.com/ismailovisroilzhon-aloliz/-GeoFS-Airbus-A350-OIS-EFB-MFD-with-realistic-sound-effects
  *
  * Free for all GeoFS pilots to use, tweak, and improve (noncommercial only — no selling).
  * Modified it or made something cool? I'd love to see your diff and test it myself!
