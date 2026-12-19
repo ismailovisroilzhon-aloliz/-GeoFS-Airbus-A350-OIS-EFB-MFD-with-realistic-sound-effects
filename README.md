@@ -4,7 +4,7 @@ Replaces the static GeoFS Airbus A350 cockpit screens with an interactive **OIS 
 
 - **Full controls & usage guide:** See `geofs_a350_user_guide.md`
 - **Author:** [Your Name / Handle]
-- **Contact:** [Your Discord / email / GitHub Discussions]
+- **Contact:** [[Your Discord](https://discord.gg/3X7ESGpbQ) / isroilismailov17@gmail.com / [GitHub Discussions](https://github.com/ismailovisroilzhon-aloliz/-GeoFS-Airbus-A350-OIS-EFB-MFD-with-realistic-sound-effects)]
 
 ## Quick Install
 
@@ -24,9 +24,9 @@ If you change anything, fix a bug, or add a feature, I'd genuinely love to see w
 ## License & Credits
 
 - **License:** [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)
-- **Required Notice:** Copyright (c) 2026 [Your Name / Handle] — Original Repo: https://github.com/[your-username]/[your-repo]
+- **Required Notice:** Copyright (c) 2026 [Isroil Ismailov / Handle] — Original Repo: (https://github.com/ismailovisroilzhon-aloliz/-GeoFS-Airbus-A350-OIS-EFB-MFD-with-realistic-sound-effects)
 - **Free for everyone:** Noncommercial personal use, modification, and sharing are welcome. No monetization, paywalls, or commercial resale is allowed.
-- **Attribution:** Keep the `Required Notice:` lines at the top of the `.user.js` file, credit **[Your Name / Handle]** with a link back here, and note what you changed.
+- **Attribution:** Keep the `Required Notice:` lines at the top of the `.user.js` file, credit **[Isroil Ismailov / Handle]** with a link back here, and note what you changed.
 
 ### Upstream & Third-Party Credits
 
