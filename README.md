@@ -4,7 +4,7 @@ Replaces the static GeoFS Airbus A350 cockpit screens with an interactive **OIS 
 
 - **Full controls & usage guide:** [geofs_a350_user_guide.md](geofs_a350_user_guide.md)
 - **Author:** Isroil Ismailov ([@ismailovisroilzhon-aloliz](https://github.com/ismailovisroilzhon-aloliz))
-- **Contact:** [Discord](https://discord.gg/3X7ESGPbQ) · [isroilismailov17@gmail.com](mailto:isroilismailov17@gmail.com) · [GitHub Discussions](https://github.com/ismailovisroilzhon-aloliz/-GeoFS-Airbus-A350-OIS-EFB-MFD-with-realistic-sound-effects/discussions)
+- **Contact:** Discord: https://discord.gg/3X7ESGPbQ · [isroilismailov17@gmail.com](mailto:isroilismailov17@gmail.com) · [GitHub Discussions](https://github.com/ismailovisroilzhon-aloliz/-GeoFS-Airbus-A350-OIS-EFB-MFD-with-realistic-sound-effects/discussions)
 
 ## Quick Install
 
