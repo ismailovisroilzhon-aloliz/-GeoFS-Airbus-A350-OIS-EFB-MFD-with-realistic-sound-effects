@@ -1,6 +1,6 @@
-# GeoFS Airbus A350 OIS / EFB + MFD + Realism (v9.5) — User Guide
+# GeoFS Airbus A350 OIS / EFB + MFD + Realism (v1.0) — User Guide
 
-**GeoFS Airbus A350 OIS / EFB + MFD + Realism (v9.5)** replaces the static A350 cockpit screens on `geo-fs.com` (`geofs.php`, including `www` and `beta`) with two interactive displays—the left-side **OIS** and the center-pedestal **dual-pane MFD** (`FMS 1` / `FMS 2`)—paired with your existing Realism Suite running headless underneath.
+**GeoFS Airbus A350 OIS / EFB + MFD + Realism (v1.0)** replaces the static A350 cockpit screens on `geo-fs.com` (`geofs.php`, including `www` and `beta`) with two interactive displays—the left-side **OIS** and the center-pedestal **dual-pane MFD** (`FMS 1` / `FMS 2`)—paired with your existing Realism Suite running headless underneath.
 
 ---
 
