@@ -1,8 +1,18 @@
-## Sharing Your Mods & Tweaks
+---
+name: Share a Community Mod / Remix
+about: Show off tweaks, fixes, or custom features you built from the A350 OIS/MFD script
+title: "[Community Mod] "
+labels: community-mod
+assignees: ''
+---
 
-This project is completely free to use, modify, and experiment with for noncommercial GeoFS use—just keep the credits at the top of the script and don't monetize it.
+**Link to your fork or script:**
+(Paste your GitHub fork URL, Compare link, or remix link)
 
-If you change anything, fix a bug, or add a feature, I'd genuinely love to see what you did and fly-test it!
-- **Fork this repo** so I can check out your changes in the Forks/Compare view.
-- **Open a Pull Request** if you think your improvement belongs in the main release.
-- Or just **drop a link in Discussions / Issues** saying what you changed.
+**What did you change or improve?**
+- 
+
+**How to test it in flight:**
+(e.g., open a specific MFD page, toggle a setting, spawn at a certain airport)
+
+**Screenshots / notes (optional):**
